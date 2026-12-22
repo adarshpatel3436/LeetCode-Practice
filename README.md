@@ -154,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/adarshpatel3436/LeetCode-Practice/tree/master/0349-intersection-of-two-arrays) |
 | [0387-first-unique-character-in-a-string](https://github.com/adarshpatel3436/LeetCode-Practice/tree/master/0387-first-unique-character-in-a-string) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/adarshpatel3436/LeetCode-Practice/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [1015-smallest-integer-divisible-by-k](https://github.com/adarshpatel3436/LeetCode-Practice/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1202-smallest-string-with-swaps](https://github.com/adarshpatel3436/LeetCode-Practice/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/adarshpatel3436/LeetCode-Practice/tree/master/1357-apply-discount-every-n-orders) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/adarshpatel3436/LeetCode-Practice/tree/master/1832-check-if-the-sentence-is-pangram) |
@@ -181,6 +182,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/adarshpatel3436/LeetCode-Practice/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0509-fibonacci-number](https://github.com/adarshpatel3436/LeetCode-Practice/tree/master/0509-fibonacci-number) |
 | [0728-self-dividing-numbers](https://github.com/adarshpatel3436/LeetCode-Practice/tree/master/0728-self-dividing-numbers) |
+| [1015-smallest-integer-divisible-by-k](https://github.com/adarshpatel3436/LeetCode-Practice/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1201-ugly-number-iii](https://github.com/adarshpatel3436/LeetCode-Practice/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/adarshpatel3436/LeetCode-Practice/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/adarshpatel3436/LeetCode-Practice/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -319,4 +321,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/adarshpatel3436/LeetCode-Practice/tree/master/2104-sum-of-subarray-ranges) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [1015-smallest-integer-divisible-by-k](https://github.com/adarshpatel3436/LeetCode-Practice/tree/master/1015-smallest-integer-divisible-by-k) |
 <!---LeetCode Topics End-->
