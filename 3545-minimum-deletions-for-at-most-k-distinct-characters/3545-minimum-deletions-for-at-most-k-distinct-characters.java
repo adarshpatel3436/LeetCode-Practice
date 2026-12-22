@@ -1,6 +1,5 @@
 class Solution {
     public int minDeletion(String s, int k) {
-        int count = 0;
 
         int[] freq = new int[26];
 
@@ -8,30 +7,15 @@ class Solution {
             freq[s.charAt(i) - 'a']++;
         }
 
+        Arrays.sort(freq);
 
-        for(int i = 0; i < 26; i++){
+        int del = 0;
+        for(int i = 0; i < 26 - k; i++){
             if(freq[i] > 0){
-                count++;
+                del += freq[i];
             }
         }
 
-        int ans = 0;
-
-        while(count > k){
-            int min = Integer.MAX_VALUE;
-            int index = -1;
-
-            for(int i = 0; i < 26; i++){
-                if(freq[i] > 0 && freq[i] < min){
-                    min = freq[i];
-                    index = i;
-                }
-            }
-
-            ans += freq[index];
-            freq[index] = 0;
-            count--;
-        }
-        return ans;
+        return del;
     }
 }
