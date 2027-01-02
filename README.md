@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0118-pascals-triangle](https://github.com/adarshpatel3436/LeetCode-Practice/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/adarshpatel3436/LeetCode-Practice/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/adarshpatel3436/LeetCode-Practice/tree/master/0136-single-number) |
+| [0152-maximum-product-subarray](https://github.com/adarshpatel3436/LeetCode-Practice/tree/master/0152-maximum-product-subarray) |
 | [0169-majority-element](https://github.com/adarshpatel3436/LeetCode-Practice/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/adarshpatel3436/LeetCode-Practice/tree/master/0229-majority-element-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/adarshpatel3436/LeetCode-Practice/tree/master/0349-intersection-of-two-arrays) |
@@ -99,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/adarshpatel3436/LeetCode-Practice/tree/master/0022-generate-parentheses) |
 | [0118-pascals-triangle](https://github.com/adarshpatel3436/LeetCode-Practice/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/adarshpatel3436/LeetCode-Practice/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0152-maximum-product-subarray](https://github.com/adarshpatel3436/LeetCode-Practice/tree/master/0152-maximum-product-subarray) |
 | [0338-counting-bits](https://github.com/adarshpatel3436/LeetCode-Practice/tree/master/0338-counting-bits) |
 | [0509-fibonacci-number](https://github.com/adarshpatel3436/LeetCode-Practice/tree/master/0509-fibonacci-number) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/adarshpatel3436/LeetCode-Practice/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
